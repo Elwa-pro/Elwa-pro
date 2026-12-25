@@ -1,76 +1,36 @@
-<div align="center">
+# Wahid EL MAGAES
 
-<h1>Wahid El Magaes</h1>
+Administrateur DevOps systèmes et réseaux. Mon portfolio : https://elwa-pro.github.io
 
-<p>
-Étudiant en Licence Administrateur Systèmes DevOps (ASD) à M2i Formation.<br>
-En recherche de stage sysadmin / réseaux / DevOps.
-</p>
+Je termine une formation d'administrateur système DevOps (Bac+3) chez M2i en février 2027. En stage à la mairie de Cesson, je m'occupe de la supervision Zabbix du réseau (environ 60 équipements).
 
-</div>
+Je cherche un CDI ou un CDD à partir du 1er mars 2027, en France, à l'étranger ou à distance. Une alternance en master à la rentrée 2027 m'intéresse aussi.
 
-<br>
+## Projets
 
-## 🛠️ Compétences
+- [prometheus-grafana-monitoring](https://github.com/Elwa-pro/prometheus-grafana-monitoring) : supervision de deux serveurs avec 15 règles d'alerte. J'ai provoqué 4 incidents pour vérifier que les alertes partent.
+- [wordpress-docker-compose-nfs](https://github.com/Elwa-pro/wordpress-docker-compose-nfs) : WordPress et MySQL en conteneurs, données sur un partage NFS, tests de panne et retour arrière.
 
-- **Systèmes** : Linux (administration), PowerShell
-- **Réseaux** : VLAN, DHCP, DNS, VPN, OSPF, FRRouting, firewall, Active Directory
-- **Virtualisation** : VMware, VirtualBox
-- **Scripting** : Bash, Python
-- **DevOps (en cours d'apprentissage)** : Git, Docker, Ansible, Jenkins, CI/CD, Terraform
+## Outils
 
-<br>
+Tous les jours : Linux (Debian, Ubuntu), Docker, Zabbix, PostgreSQL, Bash, Git.
 
-<div align="center">
+En projet : Ansible, Kubernetes, Google Cloud, Prometheus, Grafana, OSPF avec FRRouting, Windows Server, Active Directory.
 
-**Systèmes & Virtualisation**
+Les bases : Terraform, Azure, PowerShell.
 
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat&logo=windows&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white)
+---
 
-**Réseau**
+## In English
 
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white)
+DevOps, systems and network administrator. My portfolio: https://elwa-pro.github.io/en/
 
-**DevOps & Scripting**
+I finish a DevOps systems administrator course (bachelor's level) at M2i in February 2027. During my internship at Cesson town hall, I look after the Zabbix monitoring of the network (about 60 devices).
 
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+I am looking for a permanent or fixed-term job from 1 March 2027, in France, abroad or remote. I speak French and Arabic, and my English is B2.
 
-</div>
+The two projects above are documented in French. The configuration files and scripts can be read without it.
 
-<br>
+---
 
-## 📜 Certifications
-
-| Certification | Détail |
-|---|---|
-| Licence Administrateur Systèmes DevOps | En cours |
-| BTS CIEL | Cybersécurité, Informatique et réseaux, Électronique — option A Informatique et Réseaux |
-| CCNA1 | Validé |
-| PIX | 554/825 |
-
-## 🎯 Objectif
-
-Devenir administrateur systèmes/réseaux, évoluer vers la cybersécurité tout en apprenant plus sur la méthodologie DevOps.
-
-## 📌 Projets mis en avant
-
-👇 repos épinglés ci-dessous — labs réseau, automatisations, pipelines...
-
-<br>
-
-<div align="center">
-
-📧 wahid.elmagaes@gmail.com&nbsp;&nbsp;•&nbsp;&nbsp;💼 <a href="https://www.linkedin.com/in/wahid-el-magaes/">LinkedIn</a>
-
-</div>
+wahid.elmagaes@gmail.com, [LinkedIn](https://www.linkedin.com/in/wahid-el-magaes/)
