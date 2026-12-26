@@ -4,7 +4,7 @@ Administrateur DevOps systèmes et réseaux. Mon portfolio : https://elwa-pro.gi
 
 Je termine une formation d'administrateur système DevOps (Bac+3) chez M2i en février 2027. En stage à la mairie de Cesson, je m'occupe de la supervision Zabbix du réseau (environ 60 équipements).
 
-Je cherche un CDI ou un CDD à partir du 1er mars 2027, en France, à l'étranger ou à distance. Une alternance en master à la rentrée 2027 m'intéresse aussi.
+Je cherche un CDI ou un CDD à partir du 1er mars 2027, en France, à l'étranger ou à distance.
 
 ## Projets
 
