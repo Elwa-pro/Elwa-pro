@@ -2,7 +2,7 @@
 
 Administrateur systèmes et réseaux, en formation DevOps. Mon portfolio : https://elwa-pro.github.io
 
-Je termine une formation d'administrateur système DevOps (Bac+3) chez M2i en février 2027. En stage à la mairie de Cesson, je m'occupe de la supervision Zabbix du réseau (environ 60 équipements).
+Je termine une formation d'administrateur système DevOps (Bac+3) chez M2i en février 2027. En stage dans une mairie de Seine-et-Marne (77), je m'occupe de la supervision Zabbix du réseau (environ 60 équipements).
 
 Je cherche un CDI ou un CDD à partir du 1er mars 2027, en Île-de-France, mobile en France.
 
@@ -25,7 +25,7 @@ Les bases : Terraform, Azure, PowerShell.
 
 Systems and network administrator, in DevOps training. My portfolio: https://elwa-pro.github.io/en/
 
-I finish a DevOps systems administrator course (bachelor's level) at M2i in February 2027. During my internship at Cesson town hall, I look after the Zabbix monitoring of the network (about 60 devices).
+I finish a DevOps systems administrator course (bachelor's level) at M2i in February 2027. During my internship in a town hall near Paris, I look after the Zabbix monitoring of the network (about 60 devices).
 
 I am looking for a permanent or fixed-term job from 1 March 2027, in the Paris region or elsewhere in France. I speak French and Arabic, and my English is B2.
 
